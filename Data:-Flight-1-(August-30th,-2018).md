@@ -1,3 +1,5 @@
+This flight consisted of 7 parabolas.
+
 # 2018_08_30_14_21_30 - Baseline
 **Acceleration**
 ![Acceleration](https://raw.githubusercontent.com/tygamvrelis/CANRGX-Embedded/master/PastFlightData/Flight_1_August_30_2018/zero_g_only/2018_08_30_14_21_30/Accelerometer.png?raw=true)
